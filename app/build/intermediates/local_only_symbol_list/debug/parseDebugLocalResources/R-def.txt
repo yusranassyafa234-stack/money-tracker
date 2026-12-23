@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnNextMonth
+id btnPemasukan
+id btnPengeluaran
+id btnPrevMonth
+id etAmount
+id etTitle
+id pieChart
+id recyclerView
+id spinnerCategory
+id tabLayout
+id tvAmount
+id tvCategory
+id tvDate
+id tvEmpty
+id tvMonthLabel
+id tvNoData
+id tvPemasukan
+id tvPengeluaran
+id tvSaldo
+id tvTitle
+id tvTotalExpenseChart
+id viewPager
+layout activity_main
+layout dialog_add_transaction
+layout fragment_chart
+layout fragment_list
+layout item_transaction
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.MoneyTracker
