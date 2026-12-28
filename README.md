@@ -60,5 +60,5 @@ app/src/main/res/layout/
 | Nama | NIM | Bagian |
 |---|---|---|
 | Yusran Assyafa| 24091009 | Data & State |
-| Siti Fatihaturrohmah Dewi| 24091004 | Tampilan Utama & Riwayat |
+| Siti Fatihaturrohmah Dewi| 24091005 | Tampilan Utama & Riwayat |
 | Eggy Religiana Nurul Islami| 24091008 | Grafik & Layout |
